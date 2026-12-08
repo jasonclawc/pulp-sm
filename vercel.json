@@ -1,4 +1,7 @@
 {
+  "rewrites": [
+    { "source": "/mail-club", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
