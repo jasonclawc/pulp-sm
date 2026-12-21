@@ -11,51 +11,99 @@
   <meta property="og:image" content="https://pulp-sm.com/assets/home/fresh-frozen-pulp.jpg">
   <link rel="canonical" href="https://pulp-sm.com/">
   <link rel="icon" href="favicon.svg">
+  <link rel="preload" href="assets/lastik.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="home.css">
-  <script src="shop-home.js"></script>
+  <script defer src="shop-home.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#catalog">Skip to the catalog</a>
   <header class="masthead">
-    <div class="shell">
-      <div class="bar">
-        <a class="wordmark" href="./" aria-label="Pulp home">pulp.sm</a>
-        <nav aria-label="Main navigation">
-          <a href="#catalog">Shop</a>
-          <a href="mail-club.html#membership">Mail Club</a>
-          <a href="mail-club.html#archive">Archive</a>
-        </nav>
-      </div>
-      <h1>Studio Catalog</h1>
-    </div>
+    <nav aria-label="Main navigation">
+      <a href="https://shop.pulp-sm.com/collections/all"><svg width="15" height="15" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M0 0h6v6H0zm9 0h6v6H9zM0 9h6v6H0zm9 0h6v6H9z"/></svg>Shop all</a>
+      <a href="mail-club.html#membership">Mail Club</a>
+      <a href="mail-club.html#archive">Archive</a>
+      <a href="https://shop.pulp-sm.com/cart">Bag <svg width="20" height="22" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h14l1.5 14h-17zM6.5 9V5a3.5 3.5 0 0 1 7 0v4"/></svg></a>
+    </nav>
+    <h1>pulp<span class="sr-only"> Studio Catalog</span></h1>
   </header>
-  <main id="catalog">
-    <section class="products shell" aria-label="Shop Pulp clothing">
-      <ul class="spread">
-        <li>
-          <a class="product" href="https://shop.pulp-sm.com/products/fresh-frozen-pulp">
-            <div class="product-image frozen">
-              <img src="assets/home/fresh-frozen-pulp.jpg" width="1000" height="1000" fetchpriority="high" alt="Lavender T-shirt with a fluorescent green and orange print">
-            </div>
-            <div class="product-label">
-              <div><h2>Fresh Frozen Pulp</h2><p>Graphic tee</p></div>
-              <span class="arrow" aria-hidden="true"></span>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="product" href="https://shop.pulp-sm.com/products/pulp-tree">
-            <div class="product-image tree">
-              <img src="assets/home/pulp-tree.jpg" width="1000" height="1000" alt="Dark woodland-print hoodie with an orange Pulp wordmark">
-            </div>
-            <div class="product-label">
-              <div><h2>Pulp Tree</h2><p>Hoodie</p></div>
-              <span class="arrow" aria-hidden="true"></span>
-            </div>
-          </a>
-        </li>
-      </ul>
-      <a class="text-link" href="https://shop.pulp-sm.com/collections/all">View the full catalog <span class="arrow" aria-hidden="true"></span></a>
+  <main>
+    <section id="catalog" aria-label="Shop Pulp clothing" aria-roledescription="carousel" tabindex="-1">
+      <article class="look day" >
+        <div class="scenery" aria-hidden="true">
+          <img class="vista" src="assets/home/orchard.jpg" alt="" fetchpriority="high">
+          <div class="orb"></div>
+          <svg class="scrap pitcher" aria-hidden="true" viewBox="82 11 186 311" overflow="visible">
+          <defs><path id="pitcher-edge" d="M158 112L164 86 159 58 164 44 163 31 175 17 188 20 201 16 219 19 230 37 233 57 228 72 243 116 253 134 261 188 250 219 229 214 251 290 252 324H120L145 222 153 189 141 183 104 197 90 193 88 171 100 155 109 143 125 135 137 114 150 114Z"/><clipPath id="pitcher-cut"><use href="#pitcher-edge"/></clipPath></defs>
+          <use href="#pitcher-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="4"/>
+          <image href="assets/home/juiced.jpg" width="480" height="324" clip-path="url(#pitcher-cut)"/>
+        </svg>
+          <svg class="scrap slogan" aria-hidden="true" viewBox="15 20 118 106" overflow="visible">
+          <defs><path id="slogan-edge" d="M22 27L55 29 109 22 119 62 99 71 122 73 128 118 85 116 21 121 25 72 53 72 19 70Z"/><clipPath id="slogan-cut"><use href="#slogan-edge"/></clipPath></defs>
+          <use href="#slogan-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="3"/>
+          <image href="assets/home/juiced.jpg" width="480" height="324" clip-path="url(#slogan-cut)"/>
+        </svg>
+          <svg class="scrap tears" aria-hidden="true" viewBox="3 0 247 204" overflow="visible">
+          <defs><path id="tears-edge" d="M8 83L30 78 36 57 55 54 66 39 81 43 87 32 104 25 112 31 126 20 130 28 157 0H210L199 14 215 10 211 23 223 37 216 53 232 52 237 65 223 72 210 78 196 99 218 106 209 124 196 125 204 141 182 151 192 166 175 172 163 164 144 182 117 174 95 184 86 166 67 176 51 150 59 122 47 108 26 117 34 94Z"/><clipPath id="tears-cut"><use href="#tears-edge"/></clipPath></defs>
+          <use href="#tears-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="4"/>
+          <image href="assets/petals.jpg" width="347" height="380" clip-path="url(#tears-cut)"/>
+        </svg>
+          <svg class="scrap daisies" aria-hidden="true" viewBox="0 0 279 379" overflow="visible">
+          <defs><path id="daisies-edge" d="M0 26L73 9 182 13 270 0 281 22 269 57 250 92 238 124 229 142 212 160 193 175 182 197 154 220 145 242 133 248 115 276 95 289 69 327 63 325 37 352 0 380Z"/><clipPath id="daisies-cut"><use href="#daisies-edge"/></clipPath></defs>
+          <use href="#daisies-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="6"/>
+          <image href="assets/pulp-exhibit.jpg" width="304" height="380" clip-path="url(#daisies-cut)"/>
+        </svg>
+          <svg class="scrap taste" aria-hidden="true" viewBox="19 52 171 32" overflow="visible">
+          <defs><path id="taste-edge" d="M24 57L86 60 107 57 164 56 185 58 187 75 132 74 104 80 62 75 22 74Z"/><clipPath id="taste-cut"><use href="#taste-edge"/></clipPath></defs>
+          <use href="#taste-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="2"/>
+          <image href="assets/orange-world.jpg" width="285" height="380" clip-path="url(#taste-cut)"/>
+        </svg>
+        </div>
+        <a class="product" href="https://shop.pulp-sm.com/products/fresh-frozen-pulp">
+          <div class="garment"><svg class="scrap tee" aria-hidden="true" viewBox="63 95 474 410" overflow="visible">
+          <defs><path id="tee-edge" d="M71.8 236.8L157 158 257.8 104Q300 121 342 104L443 158 528.3 236.8 462 315.8 444 302V496H156V302L137.6 315.8Z"/><clipPath id="tee-cut"><use href="#tee-edge"/></clipPath></defs>
+          <use href="#tee-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="11"/>
+          <image href="assets/home/fresh-frozen-pulp.jpg" width="600" height="600" clip-path="url(#tee-cut)"/>
+        </svg></div>
+          <div class="ticket">
+            <h2>Fresh Frozen Pulp</h2>
+            <span class="price">$40</span>
+            <span class="buy">Shop tee <span class="arrow" aria-hidden="true"></span></span>
+          </div>
+        </a>
+      </article>
+      <article class="look night" hidden>
+        <div class="scenery" aria-hidden="true">
+          <img class="vista" src="assets/home/midnight.jpg" alt="" fetchpriority="low">
+          <div class="orb"></div>
+          <svg class="scrap stars" aria-hidden="true" viewBox="0 0 424 350" overflow="visible">
+          <defs><path id="stars-edge" d="M0 98L34 61 83 49 99 32 144 41 199 37 275 56 330 51 400 104 416 152 409 211 351 284 271 305 233 333 146 329 87 315 41 275 17 240Z"/><clipPath id="stars-cut"><use href="#stars-edge"/></clipPath></defs>
+          <use href="#stars-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="3"/>
+          <image href="assets/home/galaxy.jpg" width="480" height="350" clip-path="url(#stars-cut)"/>
+        </svg>
+          <svg class="scrap rider" aria-hidden="true" viewBox="0 54 300 426" overflow="visible">
+          <defs><path id="rider-edge" d="M0 313L24 303 29 240 42 207 17 166 8 134 9 101 40 55 21 113 24 139 48 176 77 188 96 205 91 193 129 204 139 221 161 186 196 167 176 155 170 143 192 136 195 119 216 118 224 137 248 141 268 110 273 84 287 82 277 131 256 164 221 219 224 250 211 275 290 310 295 324 262 361 281 415 264 433 263 480H69L66 437 45 399 18 356Z"/><clipPath id="rider-cut"><use href="#rider-edge"/></clipPath></defs>
+          <use href="#rider-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="4"/>
+          <image href="assets/home/rodeo.jpg" width="360" height="480" clip-path="url(#rider-cut)"/>
+        </svg>
+        </div>
+        <a class="product" href="https://shop.pulp-sm.com/products/pulp-tree">
+          <div class="garment"><svg class="scrap hoodie" aria-hidden="true" viewBox="23 54 554 478" overflow="visible">
+          <defs><path id="hoodie-edge" d="M211 168Q224 65 298 63Q372 64 389 168Q389 175 379 182L465 212Q508 300 561 442L566 467 564 468 569 495Q548 505 527 508L514 488 476 448 467 522H133L123 448 85 489 73 508Q49 504 31 495L36 468 34 467 39 442Q92 300 134 212L221 182Q211 176 211 168Z"/><clipPath id="hoodie-cut"><use href="#hoodie-edge"/></clipPath></defs>
+          <use href="#hoodie-edge" fill="#fff2d2" stroke="#fff2d2" stroke-linejoin="round" stroke-width="11"/>
+          <image href="assets/home/pulp-tree.jpg" width="600" height="600" clip-path="url(#hoodie-cut)"/>
+        </svg></div>
+          <div class="ticket">
+            <h2>Pulp Tree</h2>
+            <span class="price">$60</span>
+            <span class="buy">Shop hoodie <span class="arrow" aria-hidden="true"></span></span>
+          </div>
+        </a>
+      </article>
+      <div class="controls" hidden>
+        <button type="button" aria-label="Previous item"><svg width="36" height="26" viewBox="0 0 36 26" fill="none" aria-hidden="true"><path d="M2 13H33M21 2L33 13 21 24" stroke="currentColor" stroke-width="3"/></svg></button>
+        <button type="button" aria-label="Next item"><svg width="36" height="26" viewBox="0 0 36 26" fill="none" aria-hidden="true"><path d="M2 13H33M21 2L33 13 21 24" stroke="currentColor" stroke-width="3"/></svg></button>
+      </div>
+      <div class="sr-only" role="status"></div>
     </section>
     <section class="mail" aria-labelledby="mail-title">
       <div class="shell mail-layout">
