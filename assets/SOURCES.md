@@ -11,5 +11,13 @@ Studio Catalog homepage
 - home/rodeo.jpg — https://www.instagram.com/pulp.sm/p/DRNNOxJEZ49/
 - home/galaxy.jpg — https://www.instagram.com/pulp.sm/p/DQ65csCkWQH/
 - Original @pulp.sm prints, resized for the web and clipped in the page alongside petals, orange-world and pulp-exhibit.
-- home/orchard.jpg and home/midnight.jpg — generated landscape backdrops.
+- home/orchard.jpg — generated landscape backdrop.
 - home/fresh-frozen-pulp.jpg and home/pulp-tree.jpg — Pulp Shopify product photography.
+- home/shades.jpg — https://www.instagram.com/pulp.sm/p/C18DUtQLwTB/
+- home/tv.jpg — https://www.instagram.com/pulp.sm/reel/C2DC9BWr0uG/
+- home/teeth.jpg — https://www.instagram.com/pulp.sm/p/CwZDxawLfV8/
+- home/power.jpg — https://www.instagram.com/pulp.sm/p/DPemdkrETwC/
+- home/soda.jpg — https://www.instagram.com/pulp.sm/p/DO8oVG9DhU5/
+- home/roof.jpg — https://www.instagram.com/pulp.sm/p/DO3Mpw5jvxt/
+- home/skull.jpg — https://www.instagram.com/pulp.sm/p/DJFILR_RP28/
+Pulp Power and orange roof / bottle prints feature work with @totally_clips_.

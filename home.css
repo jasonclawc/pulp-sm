@@ -153,7 +153,6 @@ h1 {
 .tears { width: min(22%, 42svh); right: 1%; top: 14%; transform: rotate(12deg); }
 .daisies { width: min(23%, 42svh); bottom: -17%; right: -3%; transform: rotate(12deg); }
 .taste { width: 20%; right: 3%; top: min(48%, 31vw); transform: rotate(-7deg); }
-.stars { width: min(30%, 52svh); top: 17%; right: -3%; transform: rotate(-7deg); }
 
 .rider { height: 63%; bottom: -9%; left: -1%; transform: rotate(6deg); }
 .product { text-decoration: none; }
@@ -285,7 +284,6 @@ button:first-child svg { transform: rotate(180deg); }
   .tears { width: min(34%, 17svh); right: -4%; top: 16%; }
   .taste { width: min(36%, 19svh); top: 29%; right: 1%; }
   .daisies { width: min(41%, 24svh); bottom: -1%; right: -7%; }
-  .stars { width: min(43%, 23svh); top: 17%; right: -6%; }
 
   .garment { width: min(81vw, calc(var(--stage) * .47)); top: 48%; }
   .controls { width: 92%; top: 59%; }
@@ -312,7 +310,6 @@ button:first-child svg { transform: rotate(180deg); }
     background: url("assets/home/orchard.jpg") 7.6% 42.7% / 503% auto;
     clip-path: circle(49.3%);
   }
-  .night .orb { background-image: url("assets/home/midnight.jpg"); }
 }
 @media (min-aspect-ratio: 2/1) {
   .daisies { bottom: -22%; }
@@ -327,9 +324,50 @@ button:first-child svg { transform: rotate(180deg); }
 @media (max-width: 680px) and (min-aspect-ratio: 1/2) {
   .tears { top: 13%; }
   .taste { top: 26%; }
-  .stars { top: 14%; }
 }
 @media (min-width: 681px) and (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) {
   h1 { font-size: 17vw; }
   .taste { top: 33%; }
+}
+
+/* Original Pulp prints, cut to the contours of each subject. */
+.bottle { height: 36%; top: 11%; left: 18%; transform: rotate(16deg); }
+.wedge { width: min(26vw, 46svh); bottom: 5%; right: 2%; transform: rotate(4deg); }
+.shades { width: min(13vw, 23svh); left: 10%; top: 38%; transform: rotate(13deg); }
+.night .vista { object-position: 26% 46%; filter: sepia(.4) hue-rotate(185deg) saturate(4) brightness(.68); }
+.night .scenery { background: #101143; }
+.night .vista { mix-blend-mode: screen; }
+.teeth { width: min(21vw, 37svh); right: -1%; top: 13%; transform: rotate(-9deg); }
+.television { width: min(24vw, 46svh); bottom: -5%; right: 1%; transform: rotate(9deg); }
+.power { width: min(13vw, 24svh); left: 9%; top: 14%; transform: rotate(-12deg); }
+.skull { width: min(15vw, 27svh); bottom: -5%; right: 16%; transform: rotate(-7deg); }
+.flavor { width: min(16vw, 26svh); bottom: 8%; left: 12%; transform: rotate(-9deg); }
+@media (max-aspect-ratio: 5/4) {
+  .bottle { height: 27%; left: 16%; }
+  .shades { left: 4%; top: 35%; }
+  .wedge { bottom: 21%; right: 2%; width: 26%; }
+  .teeth { width: 26%; }
+  .television { width: 31%; }
+  .power { width: 20%; }
+  .skull { width: 22%; bottom: 8%; }
+  .flavor { width: 19%; bottom: 18%; }
+}
+@media (max-width: 680px), (max-aspect-ratio: 3/4) {
+  .bottle { top: 11%; left: 4%; height: 19%; transform: rotate(-12deg); }
+  .shades { left: -2%; top: 32%; width: 24%; }
+  .wedge { bottom: 15%; right: -2%; width: 53%; }
+  .teeth { top: 22%; width: 28%; right: -6%; }
+  .power { left: -5%; top: 22%; width: 26%; }
+  .television { right: -6%; width: 41%; bottom: 13%; }
+  .skull { right: -3%; width: 31%; bottom: -3%; }
+  .flavor { left: 1%; bottom: 19%; width: 25%; }
+  .rider { bottom: 0; }
+  .night .vista { object-position: 66% center; }
+}
+.wedge, .flavor { z-index: 1; }
+.scenery { isolation: isolate; }
+@media (min-width: 681px) and (min-aspect-ratio: 5/4) {
+  .bottle { left: 19.5%; transform: rotate(31deg); }
+  .shades { left: 8%; }
+  .flavor { left: 9%; }
 }

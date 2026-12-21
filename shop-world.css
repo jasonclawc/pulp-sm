@@ -1,0 +1,137 @@
+/* Shared by the two Pulp products and the Shopify catalog. All controls stay native. */
+body.pulp-world {
+  --pulp-paper: #fff2d2;
+  --pulp-blue: #0739b9;
+  --scene: url("assets/home/orchard.jpg");
+  --stamp: url("assets/home/juiced.jpg");
+  --top-print: url("assets/home/shades.jpg");
+  --sky: #0939bc;
+  --edge: polygon(11.8% 39.5%,26% 26%,43% 17.1%,47% 18.4%,53% 18.4%,57% 17.1%,74% 26%,88.2% 39.5%,77% 52.8%,74% 50.3%,74% 82.8%,26% 82.8%,26% 50.3%,23% 52.8%);
+}
+body.pulp-tree, .pulp-world .pulp-specimen[href*="pulp-tree"] {
+  --scene: url("assets/home/galaxy.jpg");
+  --sky: #14154b;
+  --edge: polygon(35% 28%,36% 22%,38% 17%,41% 13%,45% 11%,50% 10%,55% 11%,59% 13%,62% 17%,64% 22%,65% 28%,63% 30.5%,77.7% 35.3%,82.6% 46%,87.5% 58%,93.8% 74%,95% 82.5%,88% 85%,79.5% 75%,77.8% 87.2%,22.3% 87.2%,20.5% 75%,12% 85%,5% 82.5%,6.2% 74%,12.5% 58%,17.4% 46%,22.3% 35.3%,37% 30.5%);
+}
+.pulp-world .header__row--top {
+  background: var(--sky);
+  border: 0;
+  --color-foreground: #fff2d2;
+  --color-foreground-rgb: 255 242 210;
+  --color-primary: #fff2d2;
+  color: var(--pulp-paper);
+}
+.pulp-world .header__row--top :is(.header-logo, .menu-list__link, .header-actions__action, .search-action, .header__icon) { color: var(--pulp-paper); }
+.pulp-world .header-logo { transform: rotate(-4deg); text-shadow: 1px 1px #fc5317; }
+.pulp-world .product-information {
+  padding-block: clamp(1rem, 2vw, 2rem) 4rem;
+  background: var(--sky) var(--scene) center top / cover no-repeat;
+  background-attachment: fixed;
+}
+.pulp-tree .product-information, .pulp-world .pulp-specimen[href*="pulp-tree"] .pulp-specimen__plate { background-blend-mode: screen; }
+.pulp-world .product-details {
+  background: var(--pulp-paper);
+  padding: clamp(1.1rem, 2vw, 2rem);
+  box-shadow: 5px 7px 0 #14122070;
+}
+.pulp-world .product-details h1 {
+  font-size: clamp(2.4rem, 3.5vw, 4.5rem);
+  color: var(--pulp-ink);
+  letter-spacing: -.055em;
+  transform: rotate(-2deg);
+  margin-block: .2em;
+}
+.pulp-world .product-details .add-to-cart-button {
+  --button-background-color: #ff6126;
+  background: #ff6126;
+  color: #171617;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.pulp-world .product-details .add-to-cart-button:hover { background: #171617; color: var(--pulp-paper); }
+.pulp-world .product-details :is(td, th) { background-color: transparent !important; }
+.pulp-world .product-information media-gallery { isolation: isolate; }
+.pulp-world .product-information media-gallery :is(.media-gallery__grid, slideshow-container, slideshow-slides, .product-media-container--image, .product-media, .product-media__image) {
+  background: transparent !important;
+}
+.pulp-world .product-information media-gallery :is(.media-gallery__grid, slideshow-slides) .product-media__image,
+.pulp-world .pulp-specimen:is([href*="fresh-frozen-pulp"],[href*="pulp-tree"]) .pulp-specimen__plate img {
+  clip-path: var(--edge);
+  mix-blend-mode: normal;
+}
+.pulp-world .product-information media-gallery :is(.media-gallery__grid, slideshow-slides) .product-media,
+.pulp-world .pulp-specimen__plate {
+  --paper-edge: #fff2d2;
+  filter: drop-shadow(3px 0 var(--paper-edge)) drop-shadow(-3px 0 var(--paper-edge)) drop-shadow(0 3px var(--paper-edge)) drop-shadow(0 -3px var(--paper-edge)) drop-shadow(4px 8px 3px #15142855);
+}
+.pulp-world .product-information .media-gallery__grid > li { transform: rotate(-6deg); }
+.pulp-world .product-information .media-gallery__grid > li + li { transform: rotate(5deg) translateY(6%); }
+.pulp-world .product-information media-gallery::before,
+.pulp-world .product-information media-gallery::after {
+  content: "";
+  display: block;
+  position: absolute;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.pulp-world .product-information media-gallery::before {
+  width: 36%;
+  aspect-ratio: 264/330;
+  background-image: var(--top-print);
+  clip-path: polygon(14% 22%,19% 19%,42% 18%,47% 20%,55% 17%,62% 15%,85% 13%,89% 18%,86% 30%,75% 35%,62% 35%,55% 24%,48% 25%,45% 35%,29% 38%,17% 34%);
+  top: -12%; left: -5%; transform: rotate(-8deg);
+}
+.pulp-world .product-information media-gallery::after {
+  width: 63%;
+  aspect-ratio: 480/324;
+  background-image: var(--stamp);
+  clip-path: polygon(4% 8%,23% 6%,25% 21%,26% 22%,27% 37%,4% 38%,5% 23%);
+  top: 75%; left: 4%; transform: rotate(-8deg);
+}
+.pulp-tree .product-information media-gallery::before {
+  background-image: url("assets/home/power.jpg");
+  width: 22%;
+  aspect-ratio: 321/400;
+  clip-path: polygon(0 25%,12% 23%,25% 30%,19% 19%,25% 19%,29% 29%,46% 33%,55% 40%,59% 55%,56% 66%,45% 76%,28% 78%,9% 74%,0 61%);
+  top: -9%; left: 0%;
+}
+.pulp-tree .product-information media-gallery::after {
+  background-image: url("assets/home/shades.jpg");
+  width: 26%;
+  aspect-ratio: 264/330;
+  clip-path: polygon(17% 83%,24% 83%,25% 73%,77% 73%,79% 82%,90% 83%,91% 91%,64% 92%,54% 97%,40% 97%,40% 92%,18% 92%);
+  top: auto; bottom: -3%; left: 1%;
+}
+.pulp-world .product-information media-gallery dialog { background-color: var(--pulp-paper); }
+.pulp-world product-recommendations .product-media__image { mix-blend-mode: multiply; background: var(--pulp-paper); }
+.pulp-world .pulp-catalog__intro { background: var(--sky); padding-block: 1rem 2.25rem; }
+.pulp-world .pulp-catalog__intro h1 { color: var(--pulp-paper); transform: rotate(-2deg); font-size: clamp(3rem, 6vw, 7rem); }
+.pulp-world .pulp-spread { padding-top: 2rem; }
+.pulp-world .pulp-spread li:nth-child(2n) { padding-top: 0; }
+.pulp-world .pulp-specimen__plate {
+  background: var(--sky) var(--scene) center / cover;
+  aspect-ratio: 1.3;
+  filter: none;
+  overflow: hidden;
+}
+.pulp-world .pulp-specimen__plate img {
+  object-fit: contain;
+  width: 73%; height: auto;
+  transform: rotate(-6deg);
+  background: transparent;
+}
+.pulp-world .pulp-specimen__caption { font-weight: bold; }
+@media (min-width: 750px) {
+  .pulp-world .product-information media-gallery { top: 12vh; margin-top: 5vh; }
+  .pulp-world .product-information__grid { grid-template-columns: minmax(0, 1.75fr) minmax(365px, 1fr); }
+}
+@media (max-width: 749px) {
+  .pulp-world .product-information { background-attachment: scroll; background-size: auto 115vw; background-position: center top; padding-top: 0; }
+  .pulp-world .product-information media-gallery { overflow: clip; }
+  .pulp-world .product-information media-gallery::before { width: 48%; top: -6%; left: -4%; }
+  .pulp-world .product-information media-gallery::after { top: 79%; left: 0; width: 81%; }
+  .pulp-tree .product-information media-gallery::before { width: 28%; top: -4%; }
+  .pulp-tree .product-information media-gallery::after { width: 40%; top: auto; bottom: 0; }
+  .pulp-world .product-details { margin: 0; padding: 1.2rem; }
+  .pulp-world .product-information slideshow-controls { color: var(--pulp-paper); }
+}
