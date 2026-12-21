@@ -135,3 +135,24 @@ body.pulp-tree, .pulp-world .pulp-specimen[href*="pulp-tree"] {
   .pulp-world .product-details { margin: 0; padding: 1.2rem; }
   .pulp-world .product-information slideshow-controls { color: var(--pulp-paper); }
 }
+
+/* Horizon resets section backgrounds, including the top navigation. */
+body.pulp-world header-component.header,
+body.pulp-world .header__row.header__row--top { background: var(--sky) !important; }
+body.pulp-world .shopify-section:has(> .product-information) > .section-background,
+body.pulp-world .product-information.section {
+  background: var(--sky) var(--scene) center top / cover no-repeat fixed !important;
+}
+body.pulp-tree .product-information.section { background-blend-mode: screen; }
+.pulp-world .pulp-catalog__intro { margin-inline: 0; padding-inline: var(--pulp-gutter); }
+.pulp-world .pulp-spread { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.pulp-world .product-information__grid { align-items: start; }
+.pulp-world .product-information__media { align-self: stretch; }
+@media (max-width: 749px) {
+  body.pulp-world .product-information.section,
+  body.pulp-world .shopify-section:has(> .product-information) > .section-background {
+    background-attachment: scroll !important;
+    background-size: auto 115vw !important;
+  }
+  .pulp-world .pulp-spread { grid-template-columns: minmax(0,1fr); }
+}
