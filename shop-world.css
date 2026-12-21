@@ -156,3 +156,13 @@ body.pulp-tree .product-information.section { background-blend-mode: screen; }
   }
   .pulp-world .pulp-spread { grid-template-columns: minmax(0,1fr); }
 }
+
+/* The back mockup has a narrower hood than the front view. */
+.pulp-tree .product-media[data-media-id="72571171242150"] {
+  --edge: polygon(38.9% 30%,38.9% 24%,39.6% 19%,41.2% 15.5%,44.3% 12.3%,48% 11%,52% 11%,55.7% 12.3%,58.8% 15.5%,60.4% 19%,61.1% 24%,61.1% 30%,77.7% 35.3%,82.6% 46%,87.5% 58%,93.8% 74%,95% 82.5%,88% 85%,79.5% 75%,77.8% 87.2%,22.3% 87.2%,20.5% 75%,12% 85%,5% 82.5%,6.2% 74%,12.5% 58%,17.4% 46%,22.3% 35.3%);
+}
+@media (max-width: 749px) {
+  .pulp-world .product-information media-gallery::after { top: 76%; }
+  .pulp-tree .product-information media-gallery::after { top: auto; }
+  .pulp-tree .product-information media-gallery::before { left: 2%; }
+}
