@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/mail-club", "destination": "/index.html" }
+    { "source": "/mail-club", "destination": "/mail-club.html" }
   ],
   "headers": [
     {
