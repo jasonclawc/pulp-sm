@@ -21,3 +21,5 @@ Studio Catalog homepage
 - home/roof.jpg — https://www.instagram.com/pulp.sm/p/DO3Mpw5jvxt/
 - home/skull.jpg — https://www.instagram.com/pulp.sm/p/DJFILR_RP28/
 Pulp Power and orange roof / bottle prints feature work with @totally_clips_.
+
+- home/going-nowhere-fast.avif — Oat Gray front, Pulp Shopify, https://shop.pulp-sm.com/products/oversize-fleeced-hoodie-2

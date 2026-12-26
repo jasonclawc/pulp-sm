@@ -1,4 +1,4 @@
-/* Shared by the two Pulp products and the Shopify catalog. All controls stay native. */
+/* Shared by Pulp products and the Shopify catalog. All controls stay native. */
 body.pulp-world {
   --pulp-paper: #fff2d2;
   --pulp-blue: #0739b9;
@@ -55,7 +55,7 @@ body.pulp-tree, .pulp-world .pulp-specimen[href*="pulp-tree"] {
   background: transparent !important;
 }
 .pulp-world .product-information media-gallery :is(.media-gallery__grid, slideshow-slides) .product-media__image,
-.pulp-world .pulp-specimen:is([href*="fresh-frozen-pulp"],[href*="pulp-tree"]) .pulp-specimen__plate img {
+.pulp-world .pulp-specimen:is([href*="oversize-fleeced-hoodie-2"],[href*="fresh-frozen-pulp"],[href*="pulp-tree"]) .pulp-specimen__plate img {
   clip-path: var(--edge);
   mix-blend-mode: normal;
 }
@@ -168,3 +168,13 @@ body.pulp-tree .product-information.section { background-blend-mode: screen; }
 }
 
 .pulp-world .pulp-spread--single { grid-template-columns: minmax(0, 42rem); justify-content: center; }
+
+/* Going Nowhere Fast uses the daytime backdrop with its own garment outline. */
+body.oversize-fleeced-hoodie-2,
+.pulp-world .pulp-specimen[href*="oversize-fleeced-hoodie-2"] {
+  --fast-body: 29% 37%,25% 40%,8.6% 69.5%,5.2% 76.1%,10.6% 79.8%,15% 74.8%,25.4% 65.2%,29.4% 87.1%,70.6% 87.1%,74.6% 65.2%,85% 74.8%,89.4% 79.8%,94.8% 76.1%,91.4% 69.5%,75% 40%,71% 37%;
+  --edge: polygon(50% 13%, 46% 15%, 42% 18.5%, 38% 23%, 35.5% 28.2%, 38.5% 32%, var(--fast-body), 61.5% 32%, 64.5% 28.2%, 62% 23%, 58% 18.5%, 54% 15%);
+}
+.oversize-fleeced-hoodie-2 .product-media:is([data-media-id="73193568895142"], [data-media-id="73193568960678"], [data-media-id="73193569026214"]) {
+  --edge: polygon(50% 13%, 46% 15%, 40% 20.5%, 39.7% 32%, var(--fast-body), 60.3% 32%, 60% 20.5%, 54% 15%);
+}

@@ -377,3 +377,10 @@ button:first-child svg { transform: rotate(180deg); }
   .product { width: 82vw; }
   .ticket { width: min(77vw, 24rem); }
 }
+
+/* Give both hoodies room for the cuffs between the mobile controls. */
+@media (max-width: 680px), (max-aspect-ratio: 3/4) {
+  .controls { top: 69%; }
+  .day .ticket { width: min(81vw, 24rem); }
+  .day .ticket h2 { font-size: clamp(1.2rem, 6vw, 1.95rem); }
+}
