@@ -24,26 +24,31 @@ function turn(direction) {
   if (focused) look.querySelector('a').focus({preventScroll: true});
 }
 
-controls.hidden = false;
-controls.firstElementChild.addEventListener('click', () => turn(-1));
-controls.lastElementChild.addEventListener('click', () => turn(1));
-catalog.addEventListener('keydown', event => {
-  if (event.altKey || event.metaKey || event.ctrlKey) return;
-  if (event.key === 'ArrowLeft') turn(-1);
-  if (event.key === 'ArrowRight') turn(1);
-});
+if (looks.length > 1) enableCarousel();
 
-let start;
-catalog.addEventListener('touchstart', event => {
-  start = event.touches.length === 1 ? event.touches[0] : null;
-}, {passive: true});
-catalog.addEventListener('touchend', event => {
-  if (!start) return;
-  const end = event.changedTouches[0];
-  const dx = end.clientX - start.clientX;
-  if (Math.abs(dx) > Math.max(54, 1.5 * Math.abs(end.clientY - start.clientY))) {
-    if (event.cancelable) event.preventDefault();
-    turn(dx < 0 ? 1 : -1);
-  }
-  start = null;
-}, {passive: false});
+function enableCarousel() {
+  catalog.setAttribute("aria-roledescription", "carousel");
+  controls.hidden = false;
+  controls.firstElementChild.addEventListener('click', () => turn(-1));
+  controls.lastElementChild.addEventListener('click', () => turn(1));
+  catalog.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey) return;
+    if (event.key === 'ArrowLeft') turn(-1);
+    if (event.key === 'ArrowRight') turn(1);
+  });
+
+  let start;
+  catalog.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive: true});
+  catalog.addEventListener('touchend', event => {
+    if (!start) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    if (Math.abs(dx) > Math.max(54, 1.5 * Math.abs(end.clientY - start.clientY))) {
+      if (event.cancelable) event.preventDefault();
+      turn(dx < 0 ? 1 : -1);
+    }
+    start = null;
+  }, {passive: false});
+}

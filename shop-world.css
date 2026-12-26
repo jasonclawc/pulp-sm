@@ -166,3 +166,5 @@ body.pulp-tree .product-information.section { background-blend-mode: screen; }
   .pulp-tree .product-information media-gallery::after { top: auto; }
   .pulp-tree .product-information media-gallery::before { left: 2%; }
 }
+
+.pulp-world .pulp-spread--single { grid-template-columns: minmax(0, 42rem); justify-content: center; }
